@@ -5,7 +5,7 @@
 > **"Just say what you need."**  
 > A voice-first consumer grocery shopping application built with Next.js 16, TypeScript, Tailwind CSS, and the Web Speech API.
 
-[![Tests](https://img.shields.io/badge/tests-28%20passed-emerald)](https://github.com/)
+[![Tests](https://github.com/AnirudhKaplish/VoiceCart/actions/workflows/test.yml/badge.svg)](https://github.com/AnirudhKaplish/VoiceCart/actions/workflows/test.yml)
 [![Next.js](https://img.shields.io/badge/Next.js-16.3-black)](https://nextjs.org/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.0-blue)](https://www.typescriptlang.org/)
 [![Tailwind CSS](https://img.shields.io/badge/TailwindCSS-4.0-38bdf8)](https://tailwindcss.com/)
